@@ -3,8 +3,8 @@ class Timetraceagent < Formula
 
   desc "Runner for TimeTrace configuration, delegation, checks, and delivery"
   homepage "https://github.com/underestimatedme/TimeTraceAgent"
-  url "https://github.com/underestimatedme/TimeTraceAgent/archive/refs/tags/v0.6.15.tar.gz"
-  sha256 "27dc4c22397ab4862fc3900beefe0ef12fa5245243ceba5b36c3c8f271ccb7d0"
+  url "https://github.com/underestimatedme/TimeTraceAgent/archive/refs/tags/v0.6.20.tar.gz"
+  sha256 "8468f2d8fe34b50514f7afd21eb3c3d693507c39c27ab3d10010241601349e9b"
   license "Apache-2.0"
 
   depends_on :macos
